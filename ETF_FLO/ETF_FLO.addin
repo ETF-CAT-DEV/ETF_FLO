@@ -1,0 +1,14 @@
+<RevitAddIns>
+	<AddIn Type="Application">
+		<Name>ETF_FLO</Name>
+		<Assembly>ETF_FLO_Extension.dll</Assembly>
+		<AddInId>731C35EE-75C6-41C3-9457-2458BD889B25</AddInId>
+		<FullClassName>ETF_FLO.Application</FullClassName>
+		<VendorId>Development</VendorId>
+		<VendorDescription></VendorDescription>
+	</AddIn>
+	<ManifestSettings>
+		<UseRevitContext>False</UseRevitContext>
+		<ContextName>ETF_FLO</ContextName>
+	</ManifestSettings>
+</RevitAddIns>
